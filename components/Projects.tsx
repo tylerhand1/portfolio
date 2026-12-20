@@ -1,13 +1,11 @@
 import { portfolioData } from "@/data";
 import { Badge } from "./ui/badge";
-import { Button } from "./ui/button";
 import {
   Card,
   CardHeader,
   CardTitle,
   CardContent,
   CardDescription,
-  CardFooter,
 } from "./ui/card";
 
 const Projects = () => {
