@@ -18,7 +18,7 @@ const HeroSection = () => {
   };
 
   return (
-    <section className="min-h-svh flex flex-col items-center justify-center gap-1 md:gap-6">
+    <section className="min-h-svh px-6 sm:px-0 flex flex-col items-center justify-center gap-1 md:gap-6">
       <div className="flex flex-col gap-3">
         <h1 className="scroll-m-20 text-center text-5xl md:text-7xl font-extrabold tracking-tight text-balance">
           Tyler Hand
