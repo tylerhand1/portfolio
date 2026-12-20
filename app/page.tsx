@@ -8,12 +8,12 @@ const Home = () => {
   return (
     <>
       <Navbar />
-      <main className="px-6">
+      <main className="sm:px-6">
         <HeroSection />
         <Projects />
         <Experience />
-        <Footer />
       </main>
+      <Footer />
     </>
   );
 };

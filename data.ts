@@ -2,19 +2,19 @@ export const portfolioData = {
   projects: [
     {
       id: "lexinari",
-      title: "Lexinari: Local-First Language Learning",
-      category: "Local-First Engineering",
+      title: "Lexinari: French Reading & NLP Platform",
+      category: "Full-Stack Engineering",
       description:
-        "A language immersion companion using Dexie.js and Loro CRDT to enable zero-latency UI and 100% offline persistence. Features a data enrichment workflow for contextual metadata and an Azure-powered OCR pipeline.",
+        "A French reading web app that uses a FastAPI and spaCy NLP pipeline to lemmatize verb conjugations, generate on-click morphological breakdowns, and track vocabulary across inflected forms. Built with React, TypeScript, and Hono.",
       tags: [
         "React",
         "TypeScript",
-        "Dexie.js",
-        "SQLite WebAssembly",
-        "Loro CRDT",
-        "Azure Functions",
-        "C#",
-        ".NET",
+        "Hono",
+        "Drizzle ORM",
+        "FastAPI",
+        "spaCy",
+        "PostgreSQL",
+        "Turborepo",
       ],
       status: "Active Development",
     },
@@ -33,8 +33,7 @@ export const portfolioData = {
         "Docker",
         "AWS",
       ],
-      demoUrl: "https://chatapp.tylerhand.dev",
-      status: "Demo Available",
+      status: "Archived",
     },
     {
       id: "language-immersion",
@@ -55,19 +54,17 @@ export const portfolioData = {
   ],
   experience: [
     {
-      company: "Dents by Hand",
+      company: "Alnitak Enterprises, LLC",
       role: "Full-Stack Software Engineer",
       period: "June 2023–Present",
       summary:
         "Migrating a legacy WordPress architecture into a high-performance Next.js SSG site to optimize SEO and load times. Architecting a scalable monorepo for client intake with type-safe Hono RPC API contracts.",
       stack: [
         "Next.js",
-        "SSG",
         "TypeScript",
         "Hono",
         "Zod",
         "Tailwind CSS",
-        "Cloudflare",
         "Drizzle ORM",
         "PostgreSQL",
       ],
