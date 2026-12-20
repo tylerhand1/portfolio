@@ -26,6 +26,9 @@ jobs:
       - name: Check for ESLint errors
         run: npm run lint
 
+      - name: Check for TypeScript errors
+        run: npm run typecheck
+
   deploy:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     needs: portfolio-quality-checks

@@ -1,13 +1,11 @@
 import { portfolioData } from "@/data";
 import { Badge } from "./ui/badge";
-import { Button } from "./ui/button";
 import {
   Card,
   CardHeader,
   CardTitle,
   CardContent,
   CardDescription,
-  CardFooter,
 } from "./ui/card";
 
 const Projects = () => {
@@ -63,25 +61,6 @@ const Projects = () => {
                 </div>
               </div>
             </CardContent>
-
-            <CardFooter className="pt-4">
-              {project.demoUrl ? (
-                <Button
-                  className="bg-primary text-primary-foreground font-bold px-6 ml-auto"
-                  asChild
-                >
-                  <a
-                    href={project.demoUrl}
-                    target="_blank"
-                    rel="noreferrer noopener"
-                  >
-                    View Demo
-                  </a>
-                </Button>
-              ) : (
-                <div className="h-8" />
-              )}
-            </CardFooter>
           </Card>
         ))}
       </div>
