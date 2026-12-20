@@ -12,12 +12,12 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: "22"
+          node-version: 24
           cache: "npm"
 
       - name: Install dependencies
@@ -27,6 +27,7 @@ jobs:
         run: npm run lint
 
   deploy:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     needs: portfolio-quality-checks
     runs-on: ubuntu-latest
     permissions:
@@ -35,12 +36,12 @@ jobs:
     name: Deploy to Cloudflare Pages
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: "22"
+          node-version: 24
           cache: "npm"
 
       - name: Install & Build
@@ -49,11 +50,9 @@ jobs:
           npm run build
 
       - name: Publish
-        uses: cloudflare/pages-action@v1
-
+        uses: cloudflare/wrangler-action@v4
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          projectName: "portfolio"
-          directory: "out"
+          command: pages deploy out --project-name=portfolio
           gitHubToken: ${{ secrets.GITHUB_TOKEN }}
